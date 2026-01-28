@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.home-divider {
+    width: 80%;
+    height: 1px;
+    margin: 0px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(0,0,0,0.25),
+        transparent
+    );
+}
+
+
+/* Common screen style */
+.screen {
+    width: 100%;
+}
+
+/* Image responsive */
+.screen img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Desktop & Laptop */
+@media (min-width: 1024px) {
+    body {
+        max-width: 1200px;
+        margin: auto;
+    }
+}
+
+/* Large Desktop */
+@media (min-width: 1440px) {
+    body {
+        max-width: 1400px;
+    }
+}
